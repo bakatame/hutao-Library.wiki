@@ -2,11 +2,11 @@ Welcome to the hutao's Library wiki!
   
 You can jump directly in the following directories  
   
-# class  
+# Class  
 * [vector_c](https://github.com/bakatame/hutao-Library/wiki/vector_c)  
 * [color_c](https://github.com/bakatame/hutao-Library/wiki/color_c)  
   
-# function  
+# Function  
 * [entity](https://github.com/bakatame/hutao-Library/wiki/entity)  
 * [math](https://github.com/bakatame/hutao-Library/wiki/math)  
 * [base64](https://github.com/bakatame/hutao-Library/wiki/base64)   
