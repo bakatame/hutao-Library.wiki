@@ -69,7 +69,7 @@ new_vector:set(20, 20, 20)
 ```
     
 # :to_screen  
-`vector_c:set(x, y, z)`   
+`vector_c:to_screen()`   
 **Return Type:** `table (x: number, y: number, z: number)`  
 Returns a vector containing the coordinates where the specified position vector appears on the screen.  
 
