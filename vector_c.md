@@ -82,7 +82,7 @@ print(vector_to_screen.y)
 ```
     
 # :unpack  
-`vector_c:unpack(x, y, z)`   
+`vector_c:unpack()`   
 **Return Type:** `number, number, number`  
 Returns the x, y, and z coordinates of the vector. Note that these fields can be accessed by indexing x, y, and z.  
 
