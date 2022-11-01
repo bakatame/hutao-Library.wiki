@@ -69,7 +69,7 @@ new_vector:set(20, 20, 20)
 ```
     
 # :to_screen  
-`vector_c:set(x, y, z)` 
+`vector_c:set(x, y, z)`   
 **Return Type:** `table (x: number, y: number, z: number)`  
 Returns a vector containing the coordinates where the specified position vector appears on the screen.  
 
@@ -82,7 +82,7 @@ print(vector_to_screen.y)
 ```
     
 # :unpack  
-`vector_c:unpack(x, y, z)` 
+`vector_c:unpack(x, y, z)`   
 **Return Type:** `number, number, number`  
 Returns the x, y, and z coordinates of the vector. Note that these fields can be accessed by indexing x, y, and z.  
 
