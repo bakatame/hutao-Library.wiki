@@ -1,7 +1,7 @@
 # get_players    
 `hutao_lib.entity.get_players(enemies_only, skip_dormant)`    
-**Return Type: ** `table (c_client_entity)`
-Return player element table based on selection
+**Return Type:**`table (c_client_entity)`    
+Return player element table based on selection  
     
 | Name | Type | Description |
 | :----- |  :------ | :----- |
@@ -17,8 +17,8 @@ end
 
 # get_class    
 `hutao_lib.entity.get_class(class)`    
-**Return Type: ** `table (c_client_entity)`
-Return class element table based on selection
+**Return Type:**`table (c_client_entity)`  
+Return class element table based on selection  
     
 | Name | Type | Description |
 | :----- |  :------ | :----- |
