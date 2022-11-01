@@ -13,7 +13,7 @@ local new_vector = hutao_lib.vector(10, 10, 10)
 ```
   
 # Get
-`vector_c:get()`
+`vector_c:get()`  
 **Return Type: ** `table (x: number, y: number, z: number)`
   
 Example:  
