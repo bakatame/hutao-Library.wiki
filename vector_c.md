@@ -82,3 +82,50 @@ Returns the squared length of the vectors x and y value.
 **Return Type:** `number`  
     
 Returns the squared length of the vector.
+
+# :normalize
+vec_object:normalize(): number
+Normalizes the vector and returns the length of the vector.
+
+# :normalize_no_len
+vec_object:normalize(): number
+Normalizes the vector and returns the length of the vector.
+If the length is 0, then he returns the nil value
+
+:normalized
+vec_object:normalized(): vector
+Returns a vector with the same direction as the specified vector, but with a length of one.
+
+# :dot
+vec_object:dot(other: vector): number
+| Name | Type | Description |
+| :----- |  :------ | :----- |
+| other | vector | The vector to calculate the dot product with |
+Returns the dot product of the two given vectors.
+
+# :cross
+vec_object:cross(other: vector): number
+| Name | Type | Description |
+| :----- |  :------ | :----- |
+| other | vector | The vector to calculate the cross product with |
+Returns the cross product of two given vectors.
+
+# :dist
+`vec_object:dist(other)`: number
+| Name | Type | Description |
+| :----- |  :------ | :----- |
+| other | vector | The vector to get the distance to |
+Returns the Euclidean distance between the two given vectors.
+
+# :is_zero
+`vec_object:is_zero(tolerance)`: number
+| Name | Type | Description |
+| :----- |  :------ | :----- |
+| tolerance | number | tolerance value, can pass no arg if desired |
+is the vector zero
+
+# :clear()  
+`vec_object:clear()` 
+**Return Type:** `table (x: number, y: number, z: number)`  
+    
+Clear all your vectors to 0
