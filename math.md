@@ -10,7 +10,7 @@ Returns the clamped value.
 | max | number | The maximum value |
     
 # random_float
-`hutao_lib.math.random_float(min, max)` 
+`hutao_lib.math.random_float(min, max)`   
 **Return Type:** `number`      
 Returns a random float value.    
       
@@ -20,7 +20,7 @@ Returns a random float value.
 | max | number | Maximum boundary for the random value, included |
     
 # random_int    
-`hutao_lib.math.random_int(min, max)` 
+`hutao_lib.math.random_int(min, max)`   
 **Return Type:** `number`      
 Returns a random integer value.    
     
