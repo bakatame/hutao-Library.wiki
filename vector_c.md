@@ -1,6 +1,7 @@
 # Create  
 `hutao_lib.vector(x, y, z)`
-  
+Create a vector  
+    
 | Name | Type | Description |
 | :----- |  :------ | :----- |
 | x | number | x coordinate |
@@ -12,10 +13,11 @@ Example:
 local new_vector = hutao_lib.vector(10, 10, 10)
 ```
   
-# Get
+# :Get
 `vector_c:get()`  
 **Return Type:** `table (x: number, y: number, z: number)`
-  
+Create vector values  
+    
 Example:  
 ```lua
 local new_vector = hutao_lib.vector(10, 10, 10)
@@ -29,9 +31,10 @@ print(new_vector.y)
 print(new_vector.z)
 ```
   
-# Set
+# :Set
 `vector_c:set(x, y, z)`  
-  
+Set vector value  
+    
 | Name | Type | Description |
 | :----- |  :------ | :----- |
 | x | number | x coordinate |
@@ -43,3 +46,15 @@ Example:
 local new_vector = hutao_lib.vector(10, 10, 10)
 new_vector:set(20, 20, 20)
 ```
+
+# :to_screen  
+`vec_object:set(x, y, z)` 
+**Return Type:** `table (x: number, y: number, z: number)`  
+    
+Returns a vector containing the coordinates where the specified position vector appears on the screen.
+
+# :unpack  
+`vec_object:unpack(x, y, z)` 
+**Return Type:** `number, number, number`  
+    
+Returns the x, y, and z coordinates of the vector. Note that these fields can be accessed by indexing x, y, and z.
