@@ -34,7 +34,7 @@ print(tostring(vector_sub)) -- return "( x = 20 y = 20 z = 20 )"
 
 ```
     
-# :Get
+# :get
 `vector_c:get()`  
 **Return Type:** `table (x: number, y: number, z: number)`  
 Create vector values  
@@ -52,7 +52,7 @@ print(new_vector.y)
 print(new_vector.z)
 ```
     
-# :Set
+# :set
 `vector_c:set(x, y, z)`  
 Set vector value  
     
