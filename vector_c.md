@@ -1,5 +1,5 @@
 # Create  
-`hutao_lib.vector(x, y, z)`
+`hutao_lib.vector(x, y, z)`  
 Create a vector  
     
 | Name | Type | Description |
@@ -13,9 +13,9 @@ Example:
 local new_vector = hutao_lib.vector(10, 10, 10)
 ```
 
-# Other
-Can do a little simple math
-
+# Other  
+Can do a little simple math  
+  
 ```lua
 local new_vector = hutao_lib.vector(10, 10, 10)
 
@@ -36,7 +36,7 @@ print(tostring(vector_sub)) -- return "( x = 20 y = 20 z = 20 )"
     
 # :Get
 `vector_c:get()`  
-**Return Type:** `table (x: number, y: number, z: number)`
+**Return Type:** `table (x: number, y: number, z: number)`  
 Create vector values  
     
 Example:  
